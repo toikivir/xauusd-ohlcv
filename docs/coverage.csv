@@ -1,0 +1,13 @@
+file,feed,tf,bars,start,end,days,years,bars_per_day,vol_usable
+gc_15m.parquet,gc,15m,4485,2026-10-08 04:00:00,2026-12-17 11:45:00,61,0.19,73.5,yes (CME contract volume)
+gc_1h.parquet,gc,1h,13672,2024-07-28 22:00:00,2026-12-17 11:00:00,730,2.38,18.7,yes (CME contract volume)
+gc_30m.parquet,gc,30m,2244,2026-10-08 04:00:00,2026-12-17 11:30:00,61,0.19,36.8,yes (CME contract volume)
+gc_5m.parquet,gc,5m,13413,2026-10-08 04:00:00,2026-12-17 11:55:00,61,0.19,219.9,yes (CME contract volume)
+sift_15m.parquet,sift,15m,94176,2020-08-02 22:00:00,2026-12-17 11:45:00,1233,6.37,76.4,partial/unreliable
+sift_1h.parquet,sift,1h,25446,2020-08-02 22:00:00,2026-12-17 11:00:00,1334,6.37,19.1,partial/unreliable
+sift_30m.parquet,sift,30m,47213,2020-06-01 00:00:00,2026-12-17 11:30:00,1234,6.54,38.3,partial/unreliable
+sift_5m.parquet,sift,5m,202689,2020-01-01 23:00:00,2026-12-17 11:55:00,895,6.96,226.5,partial/unreliable
+td_15m.parquet,td,15m,174701,2020-01-24 02:00:00,2026-11-30 23:45:00,2211,6.85,79.0,no (constant 1.0)
+td_1h.parquet,td,1h,43794,2020-01-24 02:00:00,2026-11-30 23:00:00,2211,6.85,19.8,no (constant 1.0)
+td_30m.parquet,td,30m,87457,2020-01-24 02:00:00,2026-11-30 23:30:00,2211,6.85,39.6,no (constant 1.0)
+td_5m.parquet,td,5m,246572,2024-01-01 23:00:00,2026-11-30 23:55:00,993,2.91,248.3,no (constant 1.0)

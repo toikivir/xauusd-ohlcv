@@ -1,0 +1,10 @@
+All rights reserved.
+
+Copyright (c) 2026. No license is granted for redistribution, sublicensing,
+or public disclosure of the market data in this repository.
+
+The OHLCV bars in `data/` are derived from third-party market-data vendors
+(TwelveData, Sifting.io, Yahoo Finance) and remain subject to those vendors'
+terms of service. They are stored here for private research use only.
+
+The helper code in `scripts/` may be used freely by the repository owner.

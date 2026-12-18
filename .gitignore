@@ -1,0 +1,21 @@
+# never commit credentials
+.env
+.env.*
+*.key
+*.pem
+secrets*
+*api_key*
+*apikey*
+
+# python / os noise
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# scratch output — this repo holds raw data only, never derived results
+*.log
+/tmp/
